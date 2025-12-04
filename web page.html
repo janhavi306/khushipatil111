@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mobile Shopping</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      margin: 0;
+      background-color: #f8f9fa;
+      color: #333;
+    }
+
+    header {
+      background-color: #007bff;
+      color: white;
+      padding: 1rem;
+      text-align: center;
+      font-size: 1.5rem;
+      font-weight: bold;
+    }
+
+    .container {
+      padding: 1rem;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fill,minmax(200px,1fr));
+      gap: 1rem;
+    }
+
+    .product-card {
+      background-color: white;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      padding: 1rem;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .product-card img {
+      max-width: 100%;
+      border-radius: 8px;
+      height: 180px;
+      object-fit: contain;
+      margin-bottom: 1rem;
+    }
+
+    .product-name {
+      font-weight: bold;
+      margin-bottom: 0.5rem;
+      font-size: 1.1rem;
+    }
+
+    .product-price {
+      color: #28a745;
+      font-weight: bold;
+      margin-bottom: 1rem;
+      font-size: 1.2rem;
+    }
+
+    .btn-buy {
+      background-color: #007bff;
+      border: none;
+      color: white;
+      padding: 0.5rem 1rem;
+      font-size: 1rem;
+      border-radius: 4px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    .btn-buy:hover {
+      background-color: #0056b3;
+    }
+
+    footer {
+      background-color: #343a40;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+      margin-top: 2rem;
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 600px) {
+      .product-card img {
+        height: 140px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    Mobile Shopping
+  </header>
+
+  <div class="container">
+    <div class="products">
+
+      <div class="product-card">
+        <img src="https://images.samsung.com/is/image/samsung/p6pim/in/sm-m366blggins/gallery/in-galaxy-m36-5g-8gb-memory-sm-m366blggins-547806531?$684_547_JPG$" alt="Phone 1" />
+        <div class="product-name">Smartphone A1</div>
+        <div class="product-price">$299</div>
+        <button class="btn-buy">Buy Now</button>
+      </div>
+
+      <div class="product-card">
+        <img src="https://exstatic-in.vivo.com/Oz84QB3Wo0uns8j1/in/1733910485825/1ce6bb8b5e5f1d34496d0a05f1011027.png.webp" alt="Phone 2" />
+        <div class="product-name">Smartphone B2</div>
+        <div class="product-price">$399</div>
+        <button class="btn-b
